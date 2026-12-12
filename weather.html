@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather | Taman</title>
+  <meta name="description" content="Live weather forecast and packing list for Egyptian cities.">
+  <meta name="author" content="Ziad Mahmoud Elshaer">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Page: Weather | Made by: Ziad Mahmoud Elshaer (ID: 19002870) -->
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main menu">
+      <a href="index.html" class="logo">Ta<span>man</span></a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="prices.html">Fair Prices</a></li>
+        <li><a href="planner.html">Trip Planner</a></li>
+        <li><a href="guides.html">Guides</a></li>
+        <li><a href="weather.html">Weather</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Home</a> &rsaquo; Weather</p>
+    </div>
+    <section class="container page-hero">
+      <h1>Weather &amp; packing</h1>
+      <p>Live 5-day forecast for your destination, and a packing list that matches it.</p>
+    </section>
+
+    <section class="container">
+      <div class="panel">
+        <form id="cityForm" class="form-row">
+          <div class="field" style="max-width:320px">
+            <label for="citySelect">Destination</label>
+            <select id="citySelect">
+              <option>Cairo</option>
+              <option>Luxor</option>
+              <option>Aswan</option>
+              <option>Alexandria</option>
+              <option>Sharm El Sheikh</option>
+            </select>
+          </div>
+          <button type="submit" class="btn">Get forecast</button>
+        </form>
+      </div>
+
+      <p id="weatherStatus" class="loading">Loading forecast&hellip;</p>
+      <div id="weatherError" class="message message-danger hidden"></div>
+
+      <div id="weatherContent" class="hidden">
+        <div class="panel current-weather">
+          <div>
+            <p class="rate-note">Right now in <strong id="cityName"></strong></p>
+            <p class="current-temp" id="currentTemp"></p>
+          </div>
+          <div>
+            <p id="currentDesc" style="font-size:1.25rem;font-weight:600"></p>
+            <p id="currentWind" class="rate-note"></p>
+          </div>
+        </div>
+
+        <h2 class="section-title">Next 5 days</h2>
+        <div id="forecastGrid" class="forecast-grid"></div>
+
+        <div class="panel" style="margin-top:24px">
+          <h2 class="section-title">Your packing list</h2>
+          <p class="section-intro" id="packingIntro"></p>
+          <ul id="packingList" class="packing-list"></ul>
+        </div>
+      </div>
+      <p class="rate-note">Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a></p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Taman</strong> &mdash; travel Egypt at the fair price.<br>
+        &copy; <span id="year"></span> Ziad Mahmoud Elshaer &middot; BINF 301, GIU
+      </div>
+      <ul class="footer-links">
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="prices.html">Fair Prices</a></li>
+        <li><a href="planner.html">Trip Planner</a></li>
+        <li><a href="guides.html">Guides</a></li>
+        <li><a href="weather.html">Weather</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/weather.js"></script>
+</body>
+</html>

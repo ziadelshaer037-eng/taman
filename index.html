@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Taman</title>
+  <meta name="description" content="Taman helps tourists in Egypt pay fair prices.">
+  <meta name="author" content="Ziad Mahmoud Elshaer">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Page: Home | Made by: Ziad Mahmoud Elshaer (ID: 19002870) -->
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main menu">
+      <a href="index.html" class="logo">Ta<span>man</span></a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="prices.html">Fair Prices</a></li>
+        <li><a href="planner.html">Trip Planner</a></li>
+        <li><a href="guides.html">Guides</a></li>
+        <li><a href="weather.html">Weather</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Travel Egypt at the <span>fair price</span>.</h1>
+          <p>Taman helps visitors know what things really cost, plan their days, book verified local guides and pack for the weather, all in one place.</p>
+          <a href="explore.html" class="btn">Start exploring</a>
+          <a href="prices.html" class="btn btn-outline">Check a price</a>
+        </div>
+        <div class="hero-card">
+          <h3>Quick converter</h3>
+          <p>1 US dollar today is about</p>
+          <p class="hero-stat" id="homeRate">&hellip;</p>
+          <p class="rate-note" id="homeRateNote">Loading live rate&hellip;</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">The problem</h2>
+        <p class="section-intro">Most visitors to Egypt do not know the local price of a taxi ride, a souvenir or a guide. They either overpay or spend the trip worried about being overcharged. Taman puts fair price ranges, live exchange rates and verified guides in one simple website.</p>
+
+        <h2 class="section-title">What you can do</h2>
+        <div class="grid grid-3">
+          <a href="explore.html" class="card" style="text-decoration:none;color:inherit">
+            <div class="feature-icon">🧭</div>
+            <h3>Explore places</h3>
+            <p>Search and filter sights by city and type, with ticket prices in EGP.</p>
+          </a>
+          <a href="prices.html" class="card" style="text-decoration:none;color:inherit">
+            <div class="feature-icon">⚖️</div>
+            <h3>Fair Price Guide</h3>
+            <p>See fair price ranges, check a quote and convert currency at the live rate.</p>
+          </a>
+          <a href="planner.html" class="card" style="text-decoration:none;color:inherit">
+            <div class="feature-icon">🗓️</div>
+            <h3>Trip Planner</h3>
+            <p>Put your saved places into days and see your total budget.</p>
+          </a>
+          <a href="guides.html" class="card" style="text-decoration:none;color:inherit">
+            <div class="feature-icon">🧑‍🏫</div>
+            <h3>Verified Guides</h3>
+            <p>Book a licensed local guide by city and language, at a clear daily price.</p>
+          </a>
+          <a href="weather.html" class="card" style="text-decoration:none;color:inherit">
+            <div class="feature-icon">☀️</div>
+            <h3>Weather &amp; Packing</h3>
+            <p>Live 5-day forecast for your city and a packing list that fits it.</p>
+          </a>
+          <div class="card" style="background:var(--nile);color:var(--white)">
+            <h3>Why &ldquo;Taman&rdquo;?</h3>
+            <p style="color:#DDE8EA">&ldquo;Taman&rdquo; (تمن) is Egyptian Arabic for &ldquo;price&rdquo;. It is the first question every visitor asks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Taman</strong> &mdash; travel Egypt at the fair price.<br>
+        &copy; <span id="year"></span> Ziad Mahmoud Elshaer &middot; BINF 301, GIU
+      </div>
+      <ul class="footer-links">
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="prices.html">Fair Prices</a></li>
+        <li><a href="planner.html">Trip Planner</a></li>
+        <li><a href="guides.html">Guides</a></li>
+        <li><a href="weather.html">Weather</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

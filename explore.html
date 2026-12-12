@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore | Taman</title>
+  <meta name="description" content="Search and filter sights across Egypt.">
+  <meta name="author" content="Ziad Mahmoud Elshaer">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Page: Explore | Made by: Ziad Mahmoud Elshaer (ID: 19002870) -->
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main menu">
+      <a href="index.html" class="logo">Ta<span>man</span></a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="prices.html">Fair Prices</a></li>
+        <li><a href="planner.html">Trip Planner</a></li>
+        <li><a href="guides.html">Guides</a></li>
+        <li><a href="weather.html">Weather</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Home</a> &rsaquo; Explore</p>
+    </div>
+    <section class="container page-hero">
+      <h1>Explore places</h1>
+      <p>Find sights across Egypt. Filter by city and type, then save the ones you like to your trip.</p>
+    </section>
+
+    <section class="container">
+      <div class="panel">
+        <form id="filterForm" class="form-row">
+          <div class="field">
+            <label for="searchInput">Search by name</label>
+            <input type="text" id="searchInput" placeholder="e.g. temple, museum">
+          </div>
+          <div class="field">
+            <label for="cityFilter">City</label>
+            <select id="cityFilter">
+              <option value="All">All cities</option>
+              <option>Cairo</option>
+              <option>Luxor</option>
+              <option>Aswan</option>
+              <option>Alexandria</option>
+              <option>Sharm El Sheikh</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="categoryFilter">Type</label>
+            <select id="categoryFilter">
+              <option value="All">All types</option>
+              <option>History</option>
+              <option>Museum</option>
+              <option>Nature</option>
+              <option>Culture</option>
+              <option>Shopping</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="sortSelect">Sort by</label>
+            <select id="sortSelect">
+              <option value="name">Name (A&ndash;Z)</option>
+              <option value="priceLow">Price: low to high</option>
+              <option value="priceHigh">Price: high to low</option>
+            </select>
+          </div>
+          <button type="button" id="resetBtn" class="btn btn-ghost">Reset</button>
+        </form>
+        <p class="error-text" id="searchError"></p>
+      </div>
+
+      <p id="resultCount" class="section-intro"></p>
+      <div id="placesGrid" class="grid grid-3"></div>
+      <p id="noResults" class="empty-state hidden">No places found. Try another search or reset the filters.</p>
+      <div id="savedMessage" class="message message-success hidden"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Taman</strong> &mdash; travel Egypt at the fair price.<br>
+        &copy; <span id="year"></span> Ziad Mahmoud Elshaer &middot; BINF 301, GIU
+      </div>
+      <ul class="footer-links">
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="prices.html">Fair Prices</a></li>
+        <li><a href="planner.html">Trip Planner</a></li>
+        <li><a href="guides.html">Guides</a></li>
+        <li><a href="weather.html">Weather</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/explore.js"></script>
+</body>
+</html>

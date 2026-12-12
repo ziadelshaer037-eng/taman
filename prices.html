@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fair Prices | Taman</title>
+  <meta name="description" content="Fair price ranges, quote checker and live currency converter.">
+  <meta name="author" content="Ziad Mahmoud Elshaer">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Page: Fair Prices | Made by: Ziad Mahmoud Elshaer (ID: 19002870) -->
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main menu">
+      <a href="index.html" class="logo">Ta<span>man</span></a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="prices.html">Fair Prices</a></li>
+        <li><a href="planner.html">Trip Planner</a></li>
+        <li><a href="guides.html">Guides</a></li>
+        <li><a href="weather.html">Weather</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Home</a> &rsaquo; Fair Prices</p>
+    </div>
+    <section class="container page-hero">
+      <h1>Fair Price Guide</h1>
+      <p>Know what things should cost before you pay. Check a quote you were given, and convert money at today's live rate.</p>
+    </section>
+
+    <section class="container grid grid-2">
+      <div class="panel">
+        <h2 class="section-title">Currency converter</h2>
+        <p class="section-intro">Live rates from the ExchangeRate-API.</p>
+        <form id="converterForm" class="form-row" novalidate>
+          <div class="field">
+            <label for="amountInput">Amount</label>
+            <input type="number" id="amountInput" value="100" min="0.01" step="any">
+            <span class="error-text" id="amountError"></span>
+          </div>
+          <div class="field">
+            <label for="currencySelect">From</label>
+            <select id="currencySelect">
+              <option value="USD">US Dollar (USD)</option>
+              <option value="EUR">Euro (EUR)</option>
+              <option value="GBP">British Pound (GBP)</option>
+              <option value="SAR">Saudi Riyal (SAR)</option>
+              <option value="AED">UAE Dirham (AED)</option>
+            </select>
+            <span class="error-text"></span>
+          </div>
+        </form>
+        <p class="result-big" id="convertResult">&hellip;</p>
+        <p class="rate-note" id="rateNote">Loading live rates&hellip;</p>
+      </div>
+
+      <div class="panel">
+        <h2 class="section-title">Check a quote</h2>
+        <p class="section-intro">Were you quoted a price? See if it is fair.</p>
+        <form id="quoteForm" class="form-row" novalidate>
+          <div class="field">
+            <label for="itemSelect">Item</label>
+            <select id="itemSelect">
+              <option value="">Choose an item&hellip;</option>
+            </select>
+            <span class="error-text" id="itemError"></span>
+          </div>
+          <div class="field">
+            <label for="quoteInput">Price you were quoted (EGP)</label>
+            <input type="number" id="quoteInput" placeholder="e.g. 400" min="1">
+            <span class="error-text" id="quoteError"></span>
+          </div>
+          <button type="submit" class="btn">Check price</button>
+        </form>
+        <div id="verdict" class="message hidden"></div>
+      </div>
+    </section>
+
+    <section class="container">
+      <h2 class="section-title">Fair price ranges</h2>
+      <div class="form-row" style="margin-bottom:16px">
+        <div class="field" style="max-width:260px">
+          <label for="priceCategory">Show</label>
+          <select id="priceCategory">
+            <option value="All">All categories</option>
+            <option>Transport</option>
+            <option>Food</option>
+            <option>Souvenirs</option>
+            <option>Activities</option>
+          </select>
+        </div>
+      </div>
+      <table>
+        <thead>
+          <tr><th>Item</th><th>Category</th><th>Fair range (EGP)</th><th>In <span id="tableCurrency">USD</span></th></tr>
+        </thead>
+        <tbody id="priceTableBody"></tbody>
+      </table>
+      <p class="rate-note">Prices are sample estimates for this course prototype.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Taman</strong> &mdash; travel Egypt at the fair price.<br>
+        &copy; <span id="year"></span> Ziad Mahmoud Elshaer &middot; BINF 301, GIU
+      </div>
+      <ul class="footer-links">
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="prices.html">Fair Prices</a></li>
+        <li><a href="planner.html">Trip Planner</a></li>
+        <li><a href="guides.html">Guides</a></li>
+        <li><a href="weather.html">Weather</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/prices.js"></script>
+</body>
+</html>

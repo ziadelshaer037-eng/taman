@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guides | Taman</title>
+  <meta name="description" content="Book a verified local guide in Egypt.">
+  <meta name="author" content="Ziad Mahmoud Elshaer">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Page: Guides | Made by: Ziad Mahmoud Elshaer (ID: 19002870) -->
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main menu">
+      <a href="index.html" class="logo">Ta<span>man</span></a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="prices.html">Fair Prices</a></li>
+        <li><a href="planner.html">Trip Planner</a></li>
+        <li><a href="guides.html">Guides</a></li>
+        <li><a href="weather.html">Weather</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Home</a> &rsaquo; Guides</p>
+    </div>
+    <section class="container page-hero">
+      <h1>Verified local guides</h1>
+      <p>Every guide on Taman holds a Ministry of Tourism licence and shows one clear daily price, so there is nothing to bargain over.</p>
+    </section>
+
+    <section class="container">
+      <div class="panel">
+        <div class="form-row">
+          <div class="field">
+            <label for="guideCity">City</label>
+            <select id="guideCity">
+              <option value="All">All cities</option>
+              <option>Cairo</option>
+              <option>Luxor</option>
+              <option>Aswan</option>
+              <option>Alexandria</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="guideLanguage">Language</label>
+            <select id="guideLanguage">
+              <option value="All">Any language</option>
+              <option>English</option>
+              <option>French</option>
+              <option>German</option>
+              <option>Spanish</option>
+              <option>Italian</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div id="guidesGrid" class="grid grid-2"></div>
+      <p id="noGuides" class="empty-state hidden">No guides match these filters. Try another city or language.</p>
+
+      <div class="panel" id="bookingPanel" style="margin-top:24px">
+        <h2 class="section-title">Book your guide</h2>
+        <p class="section-intro" id="selectedGuideText">Choose a guide above to start your booking.</p>
+        <form id="bookingForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="fullName">Full name</label>
+              <input type="text" id="fullName" placeholder="Your name">
+              <span class="error-text" id="nameError"></span>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="you@example.com">
+              <span class="error-text" id="emailError"></span>
+            </div>
+          </div>
+          <div class="form-row" style="margin-top:12px">
+            <div class="field">
+              <label for="tourDate">Tour date</label>
+              <input type="date" id="tourDate">
+              <span class="error-text" id="dateError"></span>
+            </div>
+            <div class="field">
+              <label for="groupSize">Group size (1&ndash;10)</label>
+              <input type="number" id="groupSize" min="1" max="10" value="2">
+              <span class="error-text" id="groupError"></span>
+            </div>
+            <div class="field">
+              <label for="tourDays">Days</label>
+              <select id="tourDays">
+                <option value="1">1 day</option>
+                <option value="2">2 days</option>
+                <option value="3">3 days</option>
+              </select>
+              <span class="error-text"></span>
+            </div>
+          </div>
+          <p class="result-big" id="bookingTotal">Total: &mdash;</p>
+          <span class="error-text" id="guideError"></span><br>
+          <button type="submit" class="btn" style="margin-top:12px">Confirm booking</button>
+        </form>
+        <div id="bookingConfirm" class="message message-success hidden"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Taman</strong> &mdash; travel Egypt at the fair price.<br>
+        &copy; <span id="year"></span> Ziad Mahmoud Elshaer &middot; BINF 301, GIU
+      </div>
+      <ul class="footer-links">
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="prices.html">Fair Prices</a></li>
+        <li><a href="planner.html">Trip Planner</a></li>
+        <li><a href="guides.html">Guides</a></li>
+        <li><a href="weather.html">Weather</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/guides.js"></script>
+</body>
+</html>

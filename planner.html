@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trip Planner | Taman</title>
+  <meta name="description" content="Plan your days in Egypt and see your budget.">
+  <meta name="author" content="Ziad Mahmoud Elshaer">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Page: Trip Planner | Made by: Ziad Mahmoud Elshaer (ID: 19002870) -->
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main menu">
+      <a href="index.html" class="logo">Ta<span>man</span></a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="prices.html">Fair Prices</a></li>
+        <li><a href="planner.html">Trip Planner</a></li>
+        <li><a href="guides.html">Guides</a></li>
+        <li><a href="weather.html">Weather</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Home</a> &rsaquo; Trip Planner</p>
+    </div>
+    <section class="container page-hero">
+      <h1>Trip Planner</h1>
+      <p>Choose how many days you have, put your saved places into each day and see the total cost.</p>
+    </section>
+
+    <section class="container">
+      <div class="panel">
+        <form id="daysForm" class="form-row" novalidate>
+          <div class="field" style="max-width:220px">
+            <label for="daysInput">Number of days (1&ndash;14)</label>
+            <input type="number" id="daysInput" min="1" max="14" value="3">
+            <span class="error-text" id="daysError"></span>
+          </div>
+          <button type="submit" class="btn">Set days</button>
+          <button type="button" id="clearPlanBtn" class="btn btn-ghost">Clear plan</button>
+        </form>
+      </div>
+
+      <div class="panel">
+        <h2 class="section-title">Add a place to a day</h2>
+        <form id="addForm" class="form-row" novalidate>
+          <div class="field">
+            <label for="placeSelect">Place</label>
+            <select id="placeSelect"></select>
+            <span class="error-text" id="placeError"></span>
+          </div>
+          <div class="field" style="max-width:200px">
+            <label for="daySelect">Day</label>
+            <select id="daySelect"></select>
+            <span class="error-text"></span>
+          </div>
+          <button type="submit" class="btn">Add to day</button>
+        </form>
+        <p class="rate-note" id="savedHint"></p>
+        <div id="addMessage" class="message hidden"></div>
+      </div>
+
+      <div id="daysContainer" class="grid grid-3"></div>
+
+      <div class="panel budget-bar" style="margin-top:24px">
+        <span>Total tickets budget</span>
+        <strong id="totalBudget">0 EGP</strong>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Taman</strong> &mdash; travel Egypt at the fair price.<br>
+        &copy; <span id="year"></span> Ziad Mahmoud Elshaer &middot; BINF 301, GIU
+      </div>
+      <ul class="footer-links">
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="prices.html">Fair Prices</a></li>
+        <li><a href="planner.html">Trip Planner</a></li>
+        <li><a href="guides.html">Guides</a></li>
+        <li><a href="weather.html">Weather</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/planner.js"></script>
+</body>
+</html>
